@@ -19,7 +19,7 @@ class SegmentView: UIView {
         fatalError("init(coder:) has not been implemented")
     }
     
-    func commonInit() {
+    private func commonInit() {
     
     }
     

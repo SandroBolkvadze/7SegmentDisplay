@@ -9,15 +9,15 @@ import UIKit
 
 class DecimalView: UIView {
     
-    let digitsStack = UIStackView()
+    private let digitsStack = UIStackView()
     
-    var digitViews: [DigitView] = []
+    private var digitViews: [DigitView] = []
 
-    var decimal = 0
+    private var decimal = 0
     
-    var isOn = false
+    private var isOn = false
     
-    var decimalColor: UIColor? = nil
+    private var decimalColor: UIColor? = nil
     
     init(digitCount: Int) {
         super.init(frame: .zero)
@@ -28,8 +28,9 @@ class DecimalView: UIView {
         fatalError("init(coder:) has not been implemented")
     }
     
-    func commonInit(_ digitCount: Int) {
+    private func commonInit(_ digitCount: Int) {
         addSubview(digitsStack)
+        
         digitsStack.translatesAutoresizingMaskIntoConstraints = false
         
         digitsStack.distribution = .fillEqually
@@ -64,7 +65,7 @@ class DecimalView: UIView {
         redraw()
     }
     
-    func redraw() {
+    private func redraw() {
         var currentDecimal = decimal
 
         for (i, digitView) in digitViews.reversed().enumerated() {

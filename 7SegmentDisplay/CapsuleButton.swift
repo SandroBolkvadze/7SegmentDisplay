@@ -9,9 +9,9 @@ import UIKit
 
 class CapsuleButton: UIButton {
     
-    let horizontalPad = 20.0
+    private let horizontalPad = 20.0
     
-    let verticalPad = 0.0
+    private let verticalPad = 0.0
     
     override var intrinsicContentSize: CGSize {
         let intrinsicContentSize = super.intrinsicContentSize
