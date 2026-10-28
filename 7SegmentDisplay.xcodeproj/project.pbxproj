@@ -20,7 +20,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		AA1948D8308DDE8C00BA4F55 /* SegmentDisplayViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SegmentDisplayViewController.swift; path = ../../../../.Trash/SegmentDisplayViewController.swift; sourceTree = "<group>"; };
+		AA1948D8308DDE8C00BA4F55 /* SegmentDisplayViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SegmentDisplayViewController.swift; sourceTree = "<group>"; };
 		AA1948DA308DEBA600BA4F55 /* DecimalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecimalView.swift; sourceTree = "<group>"; };
 		AA277AC1308004EA008EAC4C /* 7SegmentDisplay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 7SegmentDisplay.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA277AC4308004EA008EAC4C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
